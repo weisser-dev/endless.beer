@@ -13,7 +13,7 @@ This fun web page was created on a Friday night where i w8 for the next dota rou
 Endless Beer is a whimsical web page that displays a humorous ASCII art of beer pouring endlessly. It's a simple and fun page that captures the spirit of a relaxed Friday night with a sense of humor.
 
 ## Usage
-Simply visit the [Endless Beer](https://weisser-dev.github.io/endless.beer/) website to enjoy the endless pour of beer. It's a lighthearted and entertaining page to brighten up your day.
+Simply visit the [Endless Beer](https://endless-beer.weisser.dev/) website to enjoy the endless pour of beer. It's a lighthearted and entertaining page to brighten up your day.
 
 ## Technical Details
 - The page uses HTML and CSS for its layout and styling.
@@ -28,7 +28,7 @@ The page is designed to be responsive, and the font size adjusts based on the sc
 - On screens with a width greater than or equal to 650px, the font size is 13px.
 
 ## Enjoy!
-Visit [Endless Beer](https://weisser-dev.github.io/endless.beer/) and have a good laugh with the endless beer pouring. It's a quirky and amusing web page to lighten up your day.
+Visit [Endless Beer](https://endless-beer.weisser.dev/) and have a good laugh with the endless beer pouring. It's a quirky and amusing web page to lighten up your day.
 
 ---
 
