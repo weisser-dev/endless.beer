@@ -1,5 +1,10 @@
 # Endless Beer Fun Page
 
+**Live:** [endless-beer.weisser.dev](https://endless-beer.weisser.dev)
+
+![Screenshot of endless-beer.weisser.dev](docs/screenshot.jpg)
+
+
 Created by Erik Weisser, [weisser.dev](https://weisser.dev/), 2019
 
 This fun web page was created on a Friday night where i w8 for the next dota round.
